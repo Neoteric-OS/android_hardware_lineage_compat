@@ -3,6 +3,8 @@ import os.path
 import shutil
 import subprocess
 
+import utils.transport
+import utils.session
 SCRIPT_DIR = os.path.dirname(os.path.realpath(__file__))
 TOP = f"{SCRIPT_DIR}/../../../.."
 
